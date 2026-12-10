@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Your real known-devices list names your own hardware - keep it private.
+/known_devices.json
